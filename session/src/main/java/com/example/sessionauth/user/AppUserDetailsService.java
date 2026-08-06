@@ -22,14 +22,19 @@ public class AppUserDetailsService implements UserDetailsService {
 
     public AppUserDetailsService(PasswordEncoder passwordEncoder) {
         this.users = Map.of(
-                "alice", User.builder()
-                        .username("alice")
+                "user1@mail.com", User.builder()
+                        .username("user1@mail.com")
                         .password(passwordEncoder.encode("password123"))
                         .roles("USER")
                         .build(),
-                "admin", User.builder()
-                        .username("admin")
-                        .password(passwordEncoder.encode("adminpass"))
+                "user2@mail.com", User.builder()
+                        .username("user2@mail.com")
+                        .password(passwordEncoder.encode("password123"))
+                        .roles("USER")
+                        .build(),
+                "admin@mail.com", User.builder()
+                        .username("admin@mail.com")
+                        .password(passwordEncoder.encode("password123"))
                         .roles("ADMIN")
                         .build()
         );

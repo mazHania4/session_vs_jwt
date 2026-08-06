@@ -22,13 +22,6 @@ public class JwtService {
     @Value("${jwt.expiration-ms}")
     private long expirationMs;
 
-    /**
-     * Builds a signed JWT for the given username, embedding their roles as a
-     * claim. This is what lets every later request be authorized without a
-     * DB lookup — the roles are trusted as of the moment the token was
-     * issued, and won't reflect anything that changes afterward until the
-     * token expires and a new one is issued.
-     */
     public String generateToken(String username, String role) {
         Date now = new Date();
         Date expiry = new Date(now.getTime() + expirationMs);
@@ -57,12 +50,6 @@ public class JwtService {
         return extractClaim(token, Claims::getExpiration);
     }
 
-    /**
-     * True only if the signature is valid AND the token hasn't expired.
-     * Any parsing failure (bad signature, malformed token, expired token,
-     * unsupported algorithm, ...) is treated as simply "not valid" — the
-     * caller doesn't need to know which specific thing was wrong.
-     */
     public boolean isTokenValid(String token) {
         try {
             extractAllClaims(token);

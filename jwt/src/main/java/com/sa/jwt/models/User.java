@@ -20,6 +20,6 @@ public class User {
 
     private UserRole role;
 
-    private boolean banned;
+    private boolean isBanned;
 
 }

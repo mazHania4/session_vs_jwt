@@ -1,5 +1,6 @@
 package com.sa.jwt.controllers;
 
+import com.sa.jwt.config.exceptions.NotFoundException;
 import com.sa.jwt.dtos.LoginReq;
 import com.sa.jwt.dtos.LoginResp;
 import com.sa.jwt.services.AuthServiceImpl;
@@ -14,7 +15,7 @@ public class AuthController {
     private final AuthServiceImpl authService;
 
     @PostMapping("/login")
-    public LoginResp login(@RequestBody LoginReq request) {
+    public LoginResp login(@RequestBody LoginReq request) throws NotFoundException {
         return authService.login(request);
     }
 

@@ -6,5 +6,5 @@ public record UserResp (
     Integer id,
     String email,
     UserRole role,
-    Boolean isBanned
+    boolean isBanned
 ) { }

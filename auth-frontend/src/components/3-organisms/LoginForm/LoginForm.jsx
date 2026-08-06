@@ -1,5 +1,5 @@
 // src/components/3-organisms/LoginForm/LoginForm.jsx
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { useAuth } from '../../../context/AuthContext';
 import { useNotification } from '../../../context/NotificationContext';
 import { FormField } from '../../2-molecules/FormField/FormField';
@@ -7,27 +7,26 @@ import { Button } from '../../1-atoms/Button/Button';
 import './LoginForm.css';
 
 export const LoginForm = () => {
-    const [formData, setFormData] = useState({ email: 'user@example.com', password: 'password123' });
-    const [isLoading, setIsLoading] = useState(false);
-
     const { authMode, activeApiUrl, handleLoginSuccess } = useAuth();
     const { showToast } = useNotification();
 
-    const handleChange = (e) => {
-        setFormData({
-            ...formData,
-            [e.target.name]: e.target.value,
-        });
-    };
+    const [email, setEmail] = useState('');
+    const [password, setPassword] = useState('');
+    const [isLoading, setIsLoading] = useState(false);
+
+    // Set default form values according to the mode active
+    useEffect(() => {
+            setEmail('user1@mail.com');
+            setPassword('password123');
+    }, [authMode]);
 
     const handleSubmit = async (e) => {
         e.preventDefault();
         setIsLoading(true);
 
         try {
-            // Intentamos iniciar sesión pasándole las credenciales y la configuración del modo activo
-            await handleLoginSuccess(formData.email, formData.password);
-            showToast(`¡Inicio de sesión exitoso en modo ${authMode.toUpperCase()}!`, 'success');
+            await handleLoginSuccess(email, password);
+            showToast(`Logged in successfully using ${authMode.toUpperCase()}!`, 'success');
         } catch (error) {
             showToast(error.message, 'error');
         } finally {
@@ -38,40 +37,38 @@ export const LoginForm = () => {
     return (
         <form className="organism-login-form" onSubmit={handleSubmit}>
             <div className="login-form-header">
-                <h2>Iniciar Sesión</h2>
-                <span className={`mode-badge ${authMode}`}>
-          Conectando a {authMode.toUpperCase()} API
-        </span>
+                <h2>Sign In</h2>
+                <span className={`mode-badge ${authMode}`}>{authMode.toUpperCase()} Mode</span>
             </div>
 
             <FormField
-                label="Correo Electrónico"
-                type="email"
+                label='Email Address'
+                type='email'
                 name="email"
-                value={formData.email}
-                onChange={handleChange}
-                placeholder="tu@email.com"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                placeholder={authMode === 'jwt' ? 'user@example.com' : 'alice'}
                 required
             />
 
             <FormField
-                label="Contraseña"
+                label="Password"
                 type="password"
                 name="password"
-                value={formData.password}
-                onChange={handleChange}
+                value={password}
+                onChange={(e) => setPassword(e.target.value)}
                 placeholder="••••••••"
                 required
             />
 
             <div className="login-form-actions">
                 <Button type="submit" variant="primary" disabled={isLoading}>
-                    {isLoading ? 'Autenticando...' : `Ingresar con ${authMode.toUpperCase()}`}
+                    {isLoading ? 'Authenticating...' : `Login via ${authMode.toUpperCase()}`}
                 </Button>
             </div>
 
             <div className="login-form-footer">
-                <div class="mode-switcher-url">Target URL: <code>{activeApiUrl}/login</code></div>
+                <div class="mode-switcher-url">Target: <code>{activeApiUrl}/auth/login</code></div>
             </div>
         </form>
     );

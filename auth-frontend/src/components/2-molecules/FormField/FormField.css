@@ -1,0 +1,19 @@
+/* src/components/2-molecules/FormField/FormField.css */
+.molecule-form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 16px;
+    width: 100%;
+}
+
+.form-field-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #334155;
+}
+
+.form-field-error {
+    font-size: 0.78rem;
+    color: #ef4444;
+}

@@ -1,0 +1,20 @@
+/* src/components/1-atoms/CodeBox/CodeBox.css */
+.atom-code-box {
+    background-color: #0f172a;
+    color: #38bdf8;
+    padding: 10px 12px;
+    border-radius: 6px;
+    font-family: 'Fira Code', 'Courier New', Courier, monospace;
+    font-size: 0.78rem;
+    line-height: 1.4;
+    overflow-x: auto;
+    margin: 0;
+    border: 1px solid #1e293b;
+    white-space: pre-wrap;
+    word-break: break-all;
+}
+
+.atom-code-box.empty {
+    color: #64748b;
+    font-style: italic;
+}

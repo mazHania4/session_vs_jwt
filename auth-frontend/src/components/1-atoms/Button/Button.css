@@ -1,0 +1,14 @@
+/* src/components/1-atoms/Button/Button.css */
+.atom-button {
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+.atom-button:disabled { opacity: 0.6; cursor: not-allowed; }
+.primary { background-color: #3b82f6; color: white; }
+.primary:hover:not(:disabled) { background-color: #2563eb; }
+.outline { background-color: transparent; border: 1px solid #3b82f6; color: #3b82f6; }
+.outline:hover:not(:disabled) { background-color: #eff6ff; }

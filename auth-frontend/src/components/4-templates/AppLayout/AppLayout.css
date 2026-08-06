@@ -1,0 +1,14 @@
+/* src/components/4-templates/AppLayout/AppLayout.css */
+.app-layout-container {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f8fafc;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+.app-layout-main {
+    flex: 1;
+    padding: 32px;
+    max-width: 1000px;
+    margin: 0 auto;
+}

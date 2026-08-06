@@ -1,0 +1,25 @@
+/* src/components/2-molecules/StorageInspector/StorageInspector.css */
+.storage-inspector-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.storage-block {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.storage-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #334155;
+}
+
+.storage-note {
+    font-size: 0.72rem;
+    color: #64748b;
+    margin: 4px 0 0 0;
+    line-height: 1.3;
+}

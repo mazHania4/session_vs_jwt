@@ -1,0 +1,51 @@
+/* src/components/3-organisms/Navbar/Navbar.css */
+.organism-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 24px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    border-radius: 8px;
+    margin-bottom: 24px;
+}
+
+.navbar-logo {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: #0f172a;
+    text-decoration: none;
+}
+
+.navbar-links {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.nav-link {
+    color: #64748b;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav-link:hover {
+    color: #2563eb;
+}
+
+.navbar-user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.user-badge {
+    font-size: 0.85rem;
+    color: #334155;
+    background-color: #f1f5f9;
+    padding: 6px 12px;
+    border-radius: 16px;
+    font-weight: 500;
+}

@@ -1,0 +1,49 @@
+/* src/components/3-organisms/LoginForm/LoginForm.css */
+.organism-login-form {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 28px;
+    max-width: 420px;
+    width: 100%;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.login-form-header {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.login-form-header h2 {
+    margin: 0;
+    font-size: 1.25rem;
+    color: #0f172a;
+}
+
+.mode-badge {
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 4px 8px;
+    border-radius: 12px;
+    text-transform: uppercase;
+}
+
+.mode-badge.jwt { background-color: #dbeafe; color: #1e40af; }
+.mode-badge.session { background-color: #fef3c7; color: #92400e; }
+
+.login-form-actions {
+    margin-top: 24px;
+}
+
+.login-form-actions button {
+    width: 100%;
+}
+
+.login-form-footer {
+    margin-top: 16px;
+    text-align: center;
+    color: #64748b;
+    font-size: 0.78rem;
+}

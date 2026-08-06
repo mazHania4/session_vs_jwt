@@ -1,0 +1,32 @@
+/* src/components/2-molecules/ModeSwitcher/ModeSwitcher.css */
+.mode-switcher-card {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 16px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.mode-switcher-title {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: bold;
+    color: #64748b;
+}
+
+.mode-switcher-url {
+    font-size: 0.8rem;
+    color: #334155;
+    background-color: #f1f5f9;
+    padding: 6px 10px;
+    border-radius: 4px;
+    word-break: break-all;
+}
+
+.mode-switcher-url code {
+    color: #5383ec;
+    font-weight: 600;
+}

@@ -1,0 +1,38 @@
+/* src/components/2-molecules/JwtDecoder/JwtDecoder.css */
+.jwt-decoder-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.inspector-subtitle {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #475569;
+    letter-spacing: 0.05em;
+}
+
+.jwt-section {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.jwt-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.jwt-header { color: #ef4444; }
+.jwt-payload { color: #a855f7; }
+.jwt-signature { color: #10b981; }
+
+.jwt-empty-alert {
+    font-size: 0.8rem;
+    color: #64748b;
+    background-color: #f1f5f9;
+    padding: 8px;
+    border-radius: 4px;
+    text-align: center;
+}

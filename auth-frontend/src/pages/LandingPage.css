@@ -1,0 +1,76 @@
+/* src/pages/LandingPage.css */
+.landing-page {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.hero-section {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.hero-section h1 {
+    margin: 0 0 12px 0;
+    font-size: 1.8rem;
+    color: #0f172a;
+}
+
+.hero-subtitle {
+    color: #64748b;
+    font-size: 1rem;
+    max-width: 600px;
+    margin: 0 auto 24px auto;
+    line-height: 1.5;
+}
+
+.hero-actions {
+    display: flex;
+    justify-content: center;
+}
+
+.comparison-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.comparison-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    padding: 24px;
+    border-radius: 12px;
+    position: relative;
+}
+
+.comparison-card h2 {
+    margin: 12px 0;
+    font-size: 1.25rem;
+    color: #0f172a;
+}
+
+.card-badge {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.card-badge.jwt { background: #dbeafe; color: #1e40af; }
+.card-badge.session { background: #fef3c7; color: #92400e; }
+
+.placeholder-text {
+    color: #94a3b8;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    font-style: italic;
+    background: #f8fafc;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px dashed #cbd5e1;
+}

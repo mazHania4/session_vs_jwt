@@ -1,0 +1,41 @@
+/* src/components/1-atoms/ToggleSwitch/ToggleSwitch.css */
+.atom-toggle-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: sans-serif;
+}
+.atom-toggle {
+    width: 50px;
+    height: 26px;
+    background-color: #cbd5e1;
+    border-radius: 15px;
+    border: none;
+    position: relative;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.atom-toggle.toggled {
+    background-color: #3b82f6;
+}
+.toggle-circle {
+    width: 20px;
+    height: 20px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    transition: transform 0.3s;
+}
+.atom-toggle.toggled .toggle-circle {
+    transform: translateX(24px);
+}
+.toggle-label {
+    font-size: 0.9rem;
+    color: #64748b;
+}
+.toggle-label.active {
+    font-weight: bold;
+    color: #0f172a;
+}
